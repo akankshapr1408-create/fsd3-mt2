@@ -6,8 +6,8 @@ Submitted by: **Akanksha Prajapati** (Roll No: `2500320100118`)
 
 ## Live Deployment
 
-- Frontend URL: _Will be updated after Render deployment_
-- Backend API URL: _Will be updated after Render deployment_
+- Frontend URL:https://fsd3-mt2-frontend-bdjc.onrender.com
+- Backend API URL:-https://fsd3-mt2-backend-5cqs.onrender.com
 
 ## Tech Stack
 
@@ -71,5 +71,3 @@ fsd3-mt2/
 - `PUT /api/items/:id` - Update item details or status (`Open`, `Claimed`, `Returned`)
 - `DELETE /api/items/:id` - Delete an item report
 
-Backend URL-https://fsd3-mt2-backend-5cqs.onrender.com
-Frontend URL-https://fsd3-mt2-frontend-bdjc.onrender.com
